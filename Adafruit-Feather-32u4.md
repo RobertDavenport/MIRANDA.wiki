@@ -3,18 +3,15 @@
 ***
 
 ## Documentation
-* [Power Management](https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/power-management)
-* [Bluetooth Installation](https://learn.adafruit.com/adafruit-feather-32u4-bluefruit-le/installing-ble-library)
-* [Arduino IDE Setup for Adafruit Boards](https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/arduino-ide-setup)
-* [Arduino IDE Setup for Feather](https://learn.adafruit.com/adafruit-feather-32u4-basic-proto/using-with-arduino-ide)
+* [Official Documentation](https://wiki.dfrobot.com/Bluno_Beetle_SKU_DFR0339)
+* [IDE Setup](https://www.dfrobot.com/blog-283.html)
+* [Bluetooth Setup](https://wiki.dfrobot.com/DFRobot_Bluetooth_4.1__BLE__User_Guide)
 
 ***
 
 ## Design Specifications
 ### Hardware
-* 3.3V
-* 5V regulator built into the USB port
-  * 5V output possible from the VBUS pin when powered from the USB port
-* 500mA peak current output
+* 5V
+* Upto 8v input into VIN.
 ### Pinout
-![](https://cdn-learn.adafruit.com/assets/assets/000/046/242/original/adafruit_products_Feather_32u4_Bluefruit_v2.3-1.png?1504885170)
+![](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/DFR0339.png)

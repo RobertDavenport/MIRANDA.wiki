@@ -18,3 +18,5 @@
 * 500mA peak current output
 ### Pinout
 ![](https://cdn-learn.adafruit.com/assets/assets/000/046/242/original/adafruit_products_Feather_32u4_Bluefruit_v2.3-1.png?1504885170)
+### Misc.
+* The Bluetooth/MAC address of the board can be found with the command "BLEGETADDR", sent over serial.
